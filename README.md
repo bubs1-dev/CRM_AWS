@@ -2,7 +2,7 @@
 ### Full-Stack CRM & ERP Platform
 
 <p align="center">
-  <img src="logo.png" alt="BizStack Logo" width="160"/>
+  <img src="logo.png" alt="BizStack Logo" width="200"/>
 </p>
 
 <p align="center">
@@ -33,7 +33,7 @@ The project follows a **hybrid Agile–Waterfall development approach**:
 
 ## 🏗️ System Architecture
 <p>
- <img src="SystemArch.png" width="130">
+ <img src="SystemArch.png" width="160">
  </p>
 
 
@@ -111,7 +111,7 @@ This approach provides:
 ## 📂 Project Structure
 
 <p>
- <img src="Crud.png" width="130">
+ <img src="Crud.png" width="160">
  </p>
 
 
