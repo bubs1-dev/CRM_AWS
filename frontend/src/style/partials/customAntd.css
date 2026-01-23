@@ -1,6 +1,10 @@
 .ant-layout {
   background: #ffffff !important;
 }
+.ant-layout {
+  position: relative;
+  overflow: hidden;
+}
 .site-layout .site-layout-background {
   background: #fff;
 }

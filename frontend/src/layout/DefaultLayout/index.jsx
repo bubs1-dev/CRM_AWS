@@ -1,4 +1,6 @@
+import Beams from '@/components/Beams';
 import React from 'react';
+
 
 import { CrudContextProvider } from '@/context/crud';
 

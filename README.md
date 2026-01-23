@@ -1,100 +1,194 @@
-<div align="center">
-    <a href="https://www.idurarapp.com/">
-  <img src="https://avatars.githubusercontent.com/u/50052356?s=200&v=4" width="128px" />
-    </a>
-    <h1>Open Source ERP / CRM Accounting Invoice Quote</h1>
-    <p align="center">
-        <p>IDURAR ERP CRM | Simple To Use</p>
-    </p>
-    
+📦 BizStack
+Full-Stack CRM & ERP Platform
+<p align="center"> <img src="assets/bizstack-logo.png" alt="BizStack Logo" width="160"/> </p> <p align="center"> <strong>BizStack</strong> is a modular, enterprise-style CRM & ERP web platform designed to manage customers, invoices, quotes, payments, and business metrics from a single dashboard. </p>
+🚀 Overview
 
-```
- Give a Star ⭐️ & Fork to this project ... Happy coding! 🤩`
-```
+BizStack is built to simulate real-world business workflows rather than being a simple CRUD demo.
+It focuses on clean architecture, scalability, and maintainability, following patterns commonly used in production ERP systems.
 
-IDURAR is Open Source ERP / CRM (Invoice / Quote / Accounting ) Based on Advanced Mern Stack (Node.js / Express.js / MongoDb / React.js ) with Ant Design (AntD) and Redux
+The project uses a hybrid Agile–Waterfall development approach:
 
-</div>
+Waterfall for core system design
 
-**🚀 Self-hosted Entreprise Version** : [https://cloud.idurarapp.com](https://cloud.idurarapp.com/)
+Agile for feature iteration and UI refinement
 
+🧠 How BizStack Works (High-Level)
 
-## Features :
+Users authenticate using JWT-based authentication.
 
-Invoice Management
+Each business entity (Customers, Invoices, Quotes, Payments) is managed via REST APIs.
 
-Payment Management
+The frontend communicates with the backend using standardized CRUD workflows.
 
-Quote Management
+Centralized state management ensures consistency across modules.
 
-Customer Management
+A dashboard aggregates data and presents real-time business metrics.
 
-Ant Design Framework(AntD) 🐜
+🏗️ System Architecture
+Frontend (React + Ant Design)
+        |
+        | REST APIs
+        |
+Backend (Node.js + Express)
+        |
+        |
+Database (MongoDB)
 
-Based on Mern Stack (Node.js / Express.js / MongoDb / React.js ) 👨‍💻
+Key Architectural Principles
 
-### May i can use IDURAR for Commercial use :
+Modular design (easy to add new ERP modules)
 
-- Yes You can use IDURAR for free for personal or Commercial use.
+Clear separation of concerns
 
-## Our Sponsors
+Stateless authentication
 
-  <a href="https://m.do.co/c/4ead8370b905?ref=idurarapp.com">
-    <img src="https://opensource.nyc3.cdn.digitaloceanspaces.com/attribution/assets/PoweredByDO/DO_Powered_by_Badge_blue.svg" width="201px">
-  </a>
+Reusable CRUD patterns
 
-#
+🧩 Core Features
+✅ CRM
 
-<img width="1403" alt="Open Source ERP CRM" src="https://github.com/idurar/idurar-erp-crm/assets/136928179/a6712286-7ca6-4822-8902-fb7523533ee8">
+Customer creation and management
 
-## Free Open Source ERP / CRM App
+Customer-linked invoices and quotes
 
-IDURAR is Open "Fair-Code" Source ERP / CRM (Invoice / Inventory / Accounting / HR) Based on Mern Stack (Node.js / Express.js / MongoDb / React.js ) with Ant Design (AntD) and Redux
+✅ ERP
 
+Invoice lifecycle management
 
-## Getting started
+Quote generation and conversion
 
-1.[Clone the repository](INSTALLATION-INSTRUCTIONS.md#step-1-clone-the-repository)
+Payment and tax tracking
 
-2.[Create Your MongoDB Account and Database Cluster](INSTALLATION-INSTRUCTIONS.md#Step-2-Create-Your-MongoDB-Account-and-Database-Cluster)
+✅ Dashboard
 
-3.[Edit the Environment File](INSTALLATION-INSTRUCTIONS.md#Step-3-Edit-the-Environment-File)
+Invoice status overview
 
-4.[Update MongoDB URI](INSTALLATION-INSTRUCTIONS.md#Step-4-Update-MongoDB-URI)
+Revenue summaries
 
-5.[Install Backend Dependencies](INSTALLATION-INSTRUCTIONS.md#Step-5-Install-Backend-Dependencies)
+Customer activity insights
 
-6.[Run Setup Script](INSTALLATION-INSTRUCTIONS.md#Step-6-Run-Setup-Script)
+✅ Security
 
-7.[Run the Backend Server](INSTALLATION-INSTRUCTIONS.md#Step-7-Run-the-Backend-Server)
+JWT-based authentication
 
-8.[Install Frontend Dependencies](INSTALLATION-INSTRUCTIONS.md#Step-8-Install-Frontend-Dependencies)
+Role-Based Access Control (RBAC)
 
-9.[Run the Frontend Server](INSTALLATION-INSTRUCTIONS.md#Step-9-Run-the-Frontend-Server)
+🛠️ Tech Stack
+Frontend
 
-## Contributing
+React
 
-1.[How to contribute](https://github.com/idurar/idurar-erp-crm/blob/master/CONTRIBUTING.md#how-to-contribute)
+Ant Design
 
-2.[Reporting issues](https://github.com/idurar/idurar-erp-crm/blob/master/CONTRIBUTING.md#reporting-issues)
+React Context API
 
-3.[Working on issues ](https://github.com/idurar/idurar-erp-crm/blob/master/CONTRIBUTING.md#working-on-issues)
+Vite
 
-4.[Submitting pull requests](https://github.com/idurar/idurar-erp-crm/blob/master/CONTRIBUTING.md#submitting-pull-requests)
+Backend
 
-5.[Commit Guidelines](https://github.com/idurar/idurar-erp-crm/blob/master/CONTRIBUTING.md#commit-guidelines)
+Node.js
 
-6.[Coding Guidelines](https://github.com/idurar/idurar-erp-crm/blob/master/CONTRIBUTING.md#coding-guidelines)
+Express.js
 
-7.[Questions](https://github.com/idurar/idurar-erp-crm/blob/master/CONTRIBUTING.md#questions)
+REST APIs
 
+Database
 
-## Show your support
+MongoDB
 
-Dont forget to give a ⭐️ to this project ... Happy coding!
+Authentication
 
-**🚀 Self-hosted Entreprise Version** : [https://cloud.idurarapp.com](https://cloud.idurarapp.com)
+JWT
 
-## License
+RBAC
 
-IDURAR is Free Open Source Released under the GNU Affero General Public License v3.0.
+🔄 CRUD Workflow (Core Concept)
+
+BizStack is built around CRUD operations, which form the foundation of all ERP systems.
+
+Operation	Purpose
+Create	Add customers, invoices, quotes
+Read	Fetch business data
+Update	Modify invoice status, customer info
+Delete	Archive or remove records
+
+This standardized approach ensures:
+
+Consistent API behavior
+
+Easier debugging
+
+Scalable feature expansion
+
+📂 Project Structure (Simplified)
+bizstack/
+├── frontend/
+│   ├── components/
+│   ├── layouts/
+│   ├── pages/
+│   └── context/
+├── backend/
+│   ├── controllers/
+│   ├── routes/
+│   ├── models/
+│   └── middleware/
+└── README.md
+
+⚙️ Setup Instructions
+Prerequisites
+
+Node.js
+
+MongoDB
+
+npm / yarn
+
+Clone Repository
+git clone https://github.com/your-username/bizstack.git
+cd bizstack
+
+Backend Setup
+cd backend
+npm install
+npm run dev
+
+Frontend Setup
+cd frontend
+npm install
+npm run dev
+
+🧪 Future Enhancements
+
+Multi-tenant support
+
+Inventory management
+
+Analytics & reporting module
+
+Role-based dashboards
+
+Cloud deployment automation
+
+🧑‍💻 Author
+
+Pushpraj Singh
+B.Tech (ECE), NIT Hamirpur
+GitHub: https://github.com/bubsl-dev
+
+LinkedIn: https://linkedin.com/in/pushpraj-singh
+
+📌 Why BizStack?
+
+BizStack was built to:
+
+Understand enterprise software architecture
+
+Practice real-world backend & frontend integration
+
+Learn how CRM/ERP systems work internally
+
+Build something scalable, not just functional
+
+⭐ If you like this project
+
+Star the repository and feel free to explore or extend it.

@@ -11,12 +11,24 @@ if (major < 20) {
 }
 
 // import environmental variables from our variables.env file
-require('dotenv').config({ path: '.env' });
-require('dotenv').config({ path: '.env.local' });
+require('dotenv').config({ path: require('path').resolve(__dirname, '../.env') });
+require('dotenv').config({ path: require('path').resolve(__dirname, '../.env.local') });
 
-mongoose.connect(process.env.DATABASE);
 
+console.log("DATABASE =", process.env.DATABASE);
+
+mongoose
+  .connect(process.env.DATABASE)
+  .then(() => {
+    console.log('MongoDB connected');
+  })
+  .catch((err) => {
+    console.error('MongoDB connection failed:', err.message);
+  });
+
+  
 const OPENAI_API_KEY = process.env.OPENAI_API_KEY;
+
 
 mongoose.connection.on('error', (error) => {
   console.log(
