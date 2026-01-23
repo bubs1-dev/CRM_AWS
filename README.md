@@ -128,9 +128,9 @@ This approach provides:
 git clone https://github.com/your-username/bizstack.git
 cd bizstack
 
-Backend Setup
+##Backend Setup
 
-##cd backend
+cd backend
 npm install
 npm run dev
 
